@@ -1,0 +1,441 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Neethu ❤️‍🩹✨ | Forever Special</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Poppins:wght@300;400;500&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #080b13;
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    overflow-x: hidden;
+}
+
+#intro {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background:
+      radial-gradient(circle, #00FFFF 0%, #10121f 45%, #080b13 100%);
+    padding: 20px;
+}
+
+.intro-small {
+    letter-spacing: 7px;
+    color: #c5b2e9;
+    font-size: 12px;
+    animation: fade 2s ease;
+}
+
+.intro-name {
+    font-family: 'Cinzel', serif;
+    font-size: clamp(55px, 12vw, 110px);
+    color: #f2dcff;
+    letter-spacing: 8px;
+    margin: 25px 0;
+    text-shadow: 0 0 20px #bd8cff, 0 0 60px #9c5bff;
+    animation: nameReveal 3s ease;
+}
+
+@keyframes nameReveal {
+    from {
+        opacity: 0;
+        letter-spacing: 30px;
+        filter: blur(15px);
+    }
+    to {
+        opacity: 1;
+        letter-spacing: 8px;
+        filter: blur(0);
+    }
+}
+
+@keyframes fade {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.intro-sub {
+    color: #c6bfd4;
+    font-size: 15px;
+    letter-spacing: 2px;
+}
+
+.start-btn {
+    margin-top: 45px;
+    background: transparent;
+    color: white;
+    border: 1px solid #c59aff;
+    padding: 15px 35px;
+    border-radius: 3px;
+    letter-spacing: 3px;
+    cursor: pointer;
+    transition: .4s;
+}
+
+.start-btn:hover {
+    background: #a36be9;
+    box-shadow: 0 0 30px #a36be9;
+}
+
+#story {
+    display: none;
+    animation: fade 2s ease;
+}
+
+.section {
+    min-height: 65vh;
+    padding: 100px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border-bottom: 1px solid #ffffff12;
+}
+
+.tag {
+    color: #FF69B4;
+    font-size: 12px;
+    letter-spacing: 5px;
+    margin-bottom: 25px;
+}
+
+.heading {
+    font-family: 'Cinzel', serif;
+    font-size: clamp(28px, 6vw, 48px);
+    color: #40E0D0;
+    margin-bottom: 35px;
+}
+
+.line {
+    max-width: 650px;
+    margin: 20px auto;
+}
+
+.eng {
+    font-size: 19px;
+    line-height: 1.9;
+    color: #f2edf8;
+    font-weight: 300;
+}
+
+.tel {
+    font-size: 15px;
+    color: #DDA0DD;
+    line-height: 1.9;
+    margin-top: 9px;
+}
+
+.timeline {
+    width: min(650px, 90%);
+    border-left: 1px solid #a77ce4;
+    margin: 30px auto;
+    text-align: left;
+    padding-left: 30px;
+}
+
+.event {
+    margin: 35px 0;
+    position: relative;
+}
+
+.event::before {
+    content: "✦";
+    position: absolute;
+    left: -39px;
+    color: #d1aaff;
+    font-size: 29px;
+}
+
+.event h3 {
+    color: #d8bdff;
+    font-family: 'Cinzel', serif;
+    margin-bottom: 12px;
+}
+.event h4 {
+    color: #d8bdff;
+    font-family: 'Cinzel', serif;
+    margin-bottom: 12px;
+    font-size: 19px;
+}
+.event h5 {
+    color: #d8bdff;
+    font-family: 'Cinzel', serif;
+    margin-bottom: 12px;
+    font-size: 19px;
+}
+.event h6 {
+    color: #d8bdff;
+    font-family: 'Cinzel', serif;
+    margin-bottom: 12px;
+    font-size: 19px;	
+}
+
+.event p {
+    color: #eee4f8;
+    line-height: 1.8;
+}
+
+.event .tel {
+    color: #bca5da;
+}
+
+.final {
+    min-height: 100vh;
+    background: radial-gradient(circle, #29203c, #080b13 70%);
+}
+
+.final h2 {
+    font-family: 'Cinzel', serif;
+    font-size: clamp(35px, 8vw, 65px);
+    color: #e6ceff;
+    text-shadow: 0 0 25px #a36be9;
+}
+
+.infinity {
+    font-size: 75px;
+    color: #c79aff;
+    margin: 25px;
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+    from { text-shadow: 0 0 10px #a36be9; }
+    to { text-shadow: 0 0 40px #d7b3ff; }
+}
+
+.last {
+    max-width: 600px;
+    line-height: 2;
+    margin: 20px;
+    color: #ded2ec;
+}
+
+footer {
+    padding: 35px;
+    text-align: center;
+    color: #9c8bab;
+    font-size: 12px;
+    letter-spacing: 3px;
+}
+</style>
+</head>
+
+<body>
+
+<section id="intro">
+    <p class="intro-small">A STORY THAT DESERVES TO BE REMEMBERED</p>
+
+    <h1 class="intro-name">NEETHU ❤️‍🩹✨</h1>
+
+    <p class="intro-sub">
+        NOT JUST A NAME. A SPECIAL PLACE IN MY LIFE.
+    </p>
+
+    <button class="start-btn" onclick="startStory()">
+        ENTER THE STORY💟✦
+    </button>
+</section>
+
+<main id="story">
+
+    <section class="section">
+        <h2 class="heading">A Special Person 💫</h2>
+
+       
+            </p>
+            <p class="tel">
+                (Konthamandi mana jeevitham lo entha important person avutharo
+                vallake teliyakunda aipotaru.)
+            </p>
+        </div>
+
+        <div class="line">
+           
+                Naa life lo nuvvu naaku alaagaa...🤗
+            </p>
+            <p class="tel">
+                (Neethu, naa life lo chala important person vi nuvvuu 😢...)
+            </p>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2 class="heading">What You Mean To Me ❤️‍🩹</h2>
+
+        <div class="line">
+            
+            </p>
+            <p class="tel">
+                (Naa life lo naaku yenta mandi ochina...
+		yevaru ochina sare neekante yekkuva yevaru kaadu....)
+            </p>
+        </div>
+
+        <div class="line">
+            <p class="eng">
+                
+            </p>
+            <p class="tel">
+                (May be nenu niku andarikante yekkuva
+		kakapovochu...kani naku ala kaadu naku nuvve yekkuva..💕)
+            </p>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2 class="heading">Not Always Perfect 🤧</h2>
+
+        <div class="line">
+            
+            </p>
+            <p class="tel">
+                (Mana madhyalo chala godavalu ayyaii..
+		chalaa sarluu vellipotav yemo ani bayapadda kudaa..
+                kani ninnu yeppudu dooram cheskovali anukoledeee...😟
+		Nenu yee relation ki aina sare perfect kakapovochu..
+		kanii andarla aina kachitanga kaadu .... 🥺)
+            </p>
+        </div>
+
+        <div class="line">
+            
+            </p>
+            <p class="tel">
+                (Naaku yeppudu oka perfect friendship relation kavali anukoledu..
+		kani nenu nenuga undali naa frd deggara anukunnaa...
+		kanii naku telsuu nenu chalaa lucky normal ga abbaila deggara matrame
+		ala undalagam kani naaaku abbai kante yekkuvga nenu nenuga undagalanu anukune person vi nuvvuu..🤗)
+            </p>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2 class="heading">A Few Things I Wish🤞</h2>
+
+        <div class="timeline">
+
+            <div class="event">
+                <h3>Always Smile 😄</h3>
+                
+                </p>
+                    (life lo yeppudu yenni sarlu godava padina sare..
+		     malli yeppudu ilage kalisi undalii 💌....)
+                </p>
+            </div>
+
+            <div class="event">
+                <h3>Never Lose Yourself 💔</h3>
+                
+                </p>
+                    (Yeppudu yevaro yem ana badha padakuu...
+		     believe in yourself...🤗)
+                </p>
+            </div>
+
+            <div class="event">
+                <h3>Be yourself 📈</h3>
+     
+                </p>
+                    (Nuvvem yela undali anukuntunnavoo...
+                     alaage unduu alage cheyyalii ani korukuntunna...)
+                </p>
+            </div>
+            <div class="event">
+                <h4>Forever ♾️</h4>
+                
+                </p>
+                    (Naa life lo yeppudu nuvv naa best friend vii...
+                     yem jarigina saree....🫠)
+                </p>
+            </div>
+            <div class="event">
+                <h5>Apologyy 🙇‍♂️</h5>
+                
+                </p>
+                    (Ninuu chalaa sarlu chala rakalu badapettanu..
+		     anduku i am soo sorryy.....inkeppudu ala cheyyanu ala matanu..❣️)
+                </p>
+            </div>
+	    <div class="event">
+                <h6>My Promise...💗</h6>
+                
+                </p>
+                    (Nuv chi anna chidarinchukunna dobbey annaa..
+		     nenu ninnu yeppatiki vadilesi ponuu... promiseee...♾️🤞)
+                </p>
+            </div>
+
+
+
+
+        </div>
+    </section>
+
+    <section class="section final">
+
+        <h2>Forever Special 💞</h2>
+
+        <div class="infinity">∞</div>
+
+        <p class="last">
+            Dear Neethu,
+
+            Naa life lo oka abbai tho kuda yee roju 
+            neetho unnanta freedom ga nenu undaledu 
+            ninnu chala sarlu badha pettuntanu chalaa
+            sarlu hurt chesuntanuuu buttt...
+
+            No matter how our friendship changes,
+            I will always be grateful that
+            you were a part of my life.
+
+            <br><br>
+
+            You are my only favourite person.
+            Not because everything was perfect,
+            but because you were always special.
+
+            <br><br>
+
+            Manam yeppudu vidipokudadoo..., Neethu.
+            You are the only person i believe
+            not every one areee sammeee.... ❤️
+        </p>
+
+        <div class="infinity">♡</div>
+
+        <p class="tag">WRITTEN FOR NEETHU 🤗· WITH LOVE</p>
+    </section>
+
+    <footer>
+        SOME PEOPLE ARE FOREVER SPECIAL AND IMP ^_^.
+    </footer>
+
+</main>
+
+<script>
+function startStory() {
+    document.getElementById("intro").style.display = "none";
+    document.getElementById("story").style.display = "block";
+    window.scrollTo(0, 0);
+}
+</script>
+
+</body>
+</html>
